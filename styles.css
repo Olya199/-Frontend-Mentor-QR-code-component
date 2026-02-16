@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+body{
+    display: block;
+    font-family: Outfit, sans-serif;
+    background-color: #D5E1EF;
+}
+
+.card{
+    display: block;
+    max-width: 256px;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-right: -50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    padding: 16px;
+    border-radius: 20px;
+
+    
+}
+
+img{
+    max-width: 256px;
+    margin: auto;
+    border-radius: 10px;
+    
+}
+
+h3{
+    color: #1F314F;
+    font-weight: bold;
+    font-size: 22px;
+    line-height: 120%;
+}
+
+article{
+    color: #68778D;
+    font-size: 15px;
+    line-height: 140%;
+}
